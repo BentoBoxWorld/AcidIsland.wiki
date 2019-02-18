@@ -61,11 +61,6 @@
 <td align='left' nowrap=nowrap>acidisland.island.expel</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap><b>/acid level <player></b></td>
-<td align='left' nowrap=nowrap>transfers island ownership to the player</td>
-<td align='left' nowrap=nowrap></td>
-</tr>
-<tr>
 <td align='left' nowrap=nowrap><b>/acid range</b></td>
 <td align='left' nowrap=nowrap>Admin island range command</td>
 <td align='left' nowrap=nowrap></td>
@@ -146,11 +141,6 @@
 <td align='left' nowrap=nowrap></td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap><b>/acid top</b></td>
-<td align='left' nowrap=nowrap>show the top ten list</td>
-<td align='left' nowrap=nowrap></td>
-</tr>
-<tr>
 <td align='left' nowrap=nowrap><b>/acid tp <player></b></td>
 <td align='left' nowrap=nowrap>teleport to a player's island</td>
 <td align='left' nowrap=nowrap>acidisland.mod.tp</td>
@@ -210,11 +200,6 @@
 <td align='left' nowrap=nowrap>acidisland.island.ban</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap><b>/ai challenges</b></td>
-<td align='left' nowrap=nowrap>Let player use the /ai challenges command</td>
-<td align='left' nowrap=nowrap>acidisland.challenges</td>
-</tr>
-<tr>
 <td align='left' nowrap=nowrap><b>/ai coop <player></b></td>
 <td align='left' nowrap=nowrap>make a player coop rank on your island</td>
 <td align='left' nowrap=nowrap>acidisland.island.team.coop</td>
@@ -238,11 +223,6 @@
 <td align='left' nowrap=nowrap><b>/ai language</b></td>
 <td align='left' nowrap=nowrap>select language</td>
 <td align='left' nowrap=nowrap>acidisland.island.language</td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap><b>/ai level <player></b></td>
-<td align='left' nowrap=nowrap>calculate your island level or show the level of [player]</td>
-<td align='left' nowrap=nowrap>acidisland.island</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/ai reset</b></td>
@@ -333,11 +313,6 @@
 <td align='left' nowrap=nowrap><b>/ai team untrust <player></b></td>
 <td align='left' nowrap=nowrap>remove trusted player rank from player</td>
 <td align='left' nowrap=nowrap>acidisland.island.team.trust</td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap><b>/ai top</b></td>
-<td align='left' nowrap=nowrap>show the Top Ten</td>
-<td align='left' nowrap=nowrap>acidisland.island</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/ai trust <player></b></td>
