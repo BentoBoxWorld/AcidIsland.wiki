@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/acid range</b></td>
-<td align='left' nowrap=nowrap>Admin island range command</td>
+<td align='left' nowrap=nowrap>AcidIsland range commands</td>
 <td align='left' nowrap=nowrap></td>
 </tr>
 <tr>
@@ -147,12 +147,12 @@
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/acid tpnether <player></b></td>
-<td align='left' nowrap=nowrap>teleport to a player's island</td>
+<td align='left' nowrap=nowrap>teleport to a player's nether island</td>
 <td align='left' nowrap=nowrap>acidisland.mod.tp</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/acid tpend <player></b></td>
-<td align='left' nowrap=nowrap>teleport to a player's island</td>
+<td align='left' nowrap=nowrap>teleport to a player's the_end island</td>
 <td align='left' nowrap=nowrap>acidisland.mod.tp</td>
 </tr>
 <tr>
@@ -167,7 +167,7 @@
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/acid why <player></b></td>
-<td align='left' nowrap=nowrap>toggle console protection debug reporting</td>
+<td align='left' nowrap=nowrap>Toggle on/off debugging for why something isn't working</td>
 <td align='left' nowrap=nowrap></td>
 </tr>
 </table>
@@ -181,7 +181,7 @@
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/ai</b></td>
-<td align='left' nowrap=nowrap>Allow /island command usage</td>
+<td align='left' nowrap=nowrap>Teleports player to their AcidIsland</td>
 <td align='left' nowrap=nowrap>acidisland.island</td>
 </tr>
 <tr>
@@ -215,8 +215,8 @@
 <td align='left' nowrap=nowrap>acidisland.island.home</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap><b>/ai info <player></b></td>
-<td align='left' nowrap=nowrap>display info about your island or the player's island</td>
+<td align='left' nowrap=nowrap><b>/ai info [player]</b></td>
+<td align='left' nowrap=nowrap>Calculate your island level or shows level of [player]</td>
 <td align='left' nowrap=nowrap>acidisland.island.info</td>
 </tr>
 <tr>
@@ -246,12 +246,12 @@
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/ai settings</b></td>
-<td align='left' nowrap=nowrap>display island settings</td>
+<td align='left' nowrap=nowrap>Displays AcidIsland Settings Menu</td>
 <td align='left' nowrap=nowrap>acidisland.island.settings</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/ai team</b></td>
-<td align='left' nowrap=nowrap>manage your team</td>
+<td align='left' nowrap=nowrap>Displays Team Commands</td>
 <td align='left' nowrap=nowrap>acidisland.island.team</td>
 </tr>
 <tr>
