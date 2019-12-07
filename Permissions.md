@@ -28,7 +28,7 @@
 <tr>
 <td align='left' nowrap=nowrap>acidisland.admin.noburn</td>
 <td align='left' nowrap=nowrap>op</td>
-<td align='left' nowrap=nowrap>Player cannot be burnned from acid</td>
+<td align='left' nowrap=nowrap>Player cannot be burned from acid</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>acidisland.admin.purge</td>
