@@ -26,6 +26,11 @@
 <td align='left' nowrap=nowrap>Player cannot be banned from an island</td>
 </tr>
 <tr>
+<td align='left' nowrap=nowrap>acidisland.admin.noburn</td>
+<td align='left' nowrap=nowrap>op</td>
+<td align='left' nowrap=nowrap>Player cannot be burnned from acid</td>
+</tr>
+<tr>
 <td align='left' nowrap=nowrap>acidisland.admin.purge</td>
 <td align='left' nowrap=nowrap>op</td>
 <td align='left' nowrap=nowrap>Let a player purge old islands</td>
@@ -109,6 +114,11 @@
 <td align='left' nowrap=nowrap>acidisland.mod.name</td>
 <td align='left' nowrap=nowrap>false</td>
 <td align='left' nowrap=nowrap>Enables naming of player's islands</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>acidisland.mod.noburn</td>
+<td align='left' nowrap=nowrap>op</td>
+<td align='left' nowrap=nowrap>Player cannot be burned from acid</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>acidisland.mod.resethome</td>
