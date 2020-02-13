@@ -26,11 +26,6 @@
 <td align='left' nowrap=nowrap>Player cannot be banned from an island</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap>acidisland.admin.noburn</td>
-<td align='left' nowrap=nowrap>op</td>
-<td align='left' nowrap=nowrap>Player cannot be burned from acid</td>
-</tr>
-<tr>
 <td align='left' nowrap=nowrap>acidisland.admin.purge</td>
 <td align='left' nowrap=nowrap>op</td>
 <td align='left' nowrap=nowrap>Let a player purge old islands</td>
