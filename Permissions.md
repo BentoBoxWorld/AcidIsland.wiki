@@ -21,11 +21,6 @@
 <td align='left' nowrap=nowrap>Let a player completely remove the island the player is on</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap>acidisland.admin.noban</td>
-<td align='left' nowrap=nowrap>op</td>
-<td align='left' nowrap=nowrap>Player cannot be banned from an island</td>
-</tr>
-<tr>
 <td align='left' nowrap=nowrap>acidisland.admin.purge</td>
 <td align='left' nowrap=nowrap>op</td>
 <td align='left' nowrap=nowrap>Let a player purge old islands</td>
