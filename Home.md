@@ -1,2 +1,5 @@
-Welcome to the AcidIsland wiki!
-This is a gamemode for bentobox. You will need bentobox first to enable this gamemode.
+# All BentoBox Documentation on ReadTheDocs!
+
+Start reading: [https://docs.bentobox.world](https://docs.bentobox.world)
+
+***
